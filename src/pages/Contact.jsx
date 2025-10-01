@@ -45,7 +45,7 @@ function Contact() {
 
         <hr className="my-4" />
 
-        <button className="w-100 btn btn-primary btn-lg" type="submit">
+        <button className="w-100 btn register-button btn-lg" type="submit">
           Send message
         </button>
       </div>

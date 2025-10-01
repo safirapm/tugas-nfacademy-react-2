@@ -35,7 +35,7 @@ export default function Header() {
           <div className="navbar-brand">
             <i
               className="fa-solid fa-book fa-2xl"
-              style={{ color: "#74C0FC" }}
+              style={{ color: "#EB5C03" }}
             ></i>
             <span className="ms-2 fs-4">bookstore</span>
           </div>
@@ -81,7 +81,7 @@ export default function Header() {
             <div className="buttons">
               <button
                 type="button"
-                className="btn btn-outline-primary me-2"
+                className="btn login-button me-2"
                 data-bs-toggle="modal"
                 data-bs-target="#signInModal"
               >
@@ -89,7 +89,7 @@ export default function Header() {
               </button>
               <button
                 type="button"
-                className="btn btn-primary"
+                className="btn register-button"
                 data-bs-toggle="modal"
                 data-bs-target="#registerModal"
               >
@@ -141,7 +141,7 @@ export default function Header() {
                   <label for="floatingPassword">Password</label>
                 </div>
                 <button
-                  className="w-100 mb-2 btn btn-lg rounded-3 btn-primary"
+                  className="w-100 mb-2 btn btn-lg rounded-3 register-button"
                   type="submit"
                 >
                   Sign in
@@ -215,7 +215,7 @@ export default function Header() {
                   <label for="floatingPassword">Password</label>
                 </div>
                 <button
-                  className="w-100 mb-2 btn btn-lg rounded-3 btn-primary"
+                  className="w-100 mb-2 btn btn-lg rounded-3 register-button"
                   type="submit"
                 >
                   Sign in

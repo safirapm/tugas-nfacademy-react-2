@@ -1,0 +1,9 @@
+.cardContainer {
+  width: 400px;
+}
+
+.image {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+}

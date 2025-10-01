@@ -1,0 +1,27 @@
+.heroContainer {
+  background-image: linear-gradient(to bottom, #ffffff0e, #ffffffdb),
+    url("https://images.unsplash.com/photo-1670031652376-e2b853e67390?q=80&w=2428&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  object-fit: cover;
+}
+
+.heroDetails h1 {
+  font-size: 32px;
+}
+
+.heroDetails h3 {
+  font-size: 24px;
+}
+
+.heroDetails p {
+  font-size: 18px;
+}
+
+.heroButton {
+  background: #eb5c03ff;
+  color: white;
+}
+
+.heroButton:hover {
+  background: #db4500ff;
+  color: white;
+}

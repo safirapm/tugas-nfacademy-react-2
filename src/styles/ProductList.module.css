@@ -1,0 +1,95 @@
+.products {
+  padding: 24px;
+  background-color: #fcfcfcff;
+}
+
+.title {
+  font-size: 2rem;
+  color: #eb5c03ff;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  /* gap: 20px; */
+}
+
+.card {
+  padding: 24px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: left;
+
+  /* background-color: #fff;
+  border: 1px solid #e7e9ec; */
+}
+
+.image {
+  height: 250px;
+  width: max-content;
+  object-fit: cover;
+  border-radius: 4px;
+
+  /* margin: auto;
+  padding: auto;
+  display: block; */
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.authorName {
+  font-size: 14px;
+  color: #505050ff;
+}
+
+.price {
+  font-size: 16px;
+  color: #eb5c03ff;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  margin-bottom: 16px;
+  height: 40px;
+  width: 400px;
+  padding: 12px;
+  border: 1px solid #e7e9ec;
+  border-radius: 4px;
+}
+
+.formContainer {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #e7e9ec;
+  box-shadow: 0 4px 6px #8787871b;
+}
+
+.formTitle {
+  margin-right: 40px;
+}
+
+.addButton {
+  background: #eb5c03ff;
+  color: white;
+  border-radius: none;
+}
+
+.addButton:hover {
+  background: #db4500ff;
+  color: white;
+}

@@ -1,12 +1,13 @@
-import "../../../styles.css";
-import bookHero from "../../../img/book-hero.jpg";
+import styles from "../../../styles/Hero.module.css";
+import bookHero from "../../../img/book-hero.png";
 
 export default function Hero() {
   return (
     <>
-      <div className="container my-5">
+      <div className={`${styles.heroContainer} container-fluid`}>
         <div className="row p-4 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg">
-          <div className="col-lg-7 p-3 p-lg-5 pt-lg-3">
+          <div className={`${styles.heroDetails} col-lg-7 p-3 p-lg-5 pt-lg-3`}>
+            <h3>#1 Book of the Month</h3>
             <h1 className="display-4 fw-bold lh-1 text-body-emphasis">
               As Long As the Lemon Tree Grows
             </h1>
@@ -20,7 +21,7 @@ export default function Hero() {
             <div className="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3">
               <button
                 type="button"
-                className="btn btn-primary btn-lg px-4 me-md-2 fw-bold"
+                className={`${styles.heroButton} btn btn-lg px-4 me-md-2 fw-bold`}
               >
                 Buy Now
               </button>

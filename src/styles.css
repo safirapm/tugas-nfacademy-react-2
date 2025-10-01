@@ -27,3 +27,26 @@
 footer {
   margin-top: auto;
 }
+
+.login-button {
+  border: solid 1px #eb5c03ff;
+  color: black;
+  border-radius: none;
+}
+
+.login-button:hover {
+  background: #eb5c03ff;
+  color: white;
+  border-radius: none;
+}
+
+.register-button {
+  background: #eb5c03ff;
+  color: white;
+  border-radius: none;
+}
+
+.register-button:hover {
+  background: #db4500ff;
+  color: white;
+}
